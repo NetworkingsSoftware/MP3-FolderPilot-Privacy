@@ -22,13 +22,27 @@ The app stores settings in its private storage on your device until you change o
 
 Searches, the running sleep timer, tags and artwork are temporary. The app keeps no listening history or search log.
 
-## Clearing data and restoring files
+## How favorites work
+
+Tap the heart to mark a track as a favorite. FolderPilot keeps a list of file paths relative to your chosen music folder. For example, it remembers `Jazz/Blue.mp3`. It does not copy the song or edit its tags. Tap the heart again to remove just the favorite.
+
+When you move a track in FolderPilot, its favorite follows it. Moving or renaming it in another app can break the link. **Sending a track to Trash removes its favorite.** After restoring the file, tap the heart again to add it back.
+
+With folder memory on, the list is stored privately on your device between sessions. Turning it off clears the saved list. Favorites can still appear during the current session. Choosing a different root folder or resetting the app clears the list.
+
+## How Trash works
+
+Removing a track moves the actual file to the visible `FolderPilot Prullenbak` folder under your chosen music folder. For example, `Jazz/Blue.mp3` becomes `FolderPilot Prullenbak/Jazz/Blue.mp3`. This is separate from Android’s system trash. FolderPilot reads this folder to show removed items and keeps no separate deletion history.
+
+Before moving a folder without music, the app checks names and attributes, including hidden entries. The whole folder moves to a separate recovery location inside Trash, including all subfolders and files. Other apps with access can read, change or sync these files.
+
+**Restore** returns an item to its original location without overwriting an existing file. If you change music folders, select the original folder again to see its Trash. You can also use a file manager. Items stay there until restored, moved or deleted. FolderPilot never empties Trash automatically.
+
+**Empty Trash permanently deletes the listed tracks and folders, including everything inside those folders.** Review the list carefully. It may include music added manually. To confirm, enter the total number of tracks and folders shown, counting each removed folder once, then choose Delete. FolderPilot has no cloud backup and cannot undo this action.
+
+## Clearing app data
 
 Turn off folder memory to clear saved library references and release persistent folder access. Access may continue for the current session. Resetting all settings stops playback, clears preferences and releases saved access. Resetting or uninstalling the app leaves music and trash in place.
-
-**File changes affect real files.** Removing a song moves it to the visible `FolderPilot Prullenbak` folder inside your selected folder. Before moving a folder without music, the app checks names and attributes, including hidden entries. All contents move with the folder. Other apps with access to this location may read, change or sync these files.
-
-Trash never empties automatically. Restore items from Trash while the files are available, or use a file manager. **Confirming Empty trash permanently deletes the listed tracks and folders, including their contents.** This may include music placed there manually. The app has no cloud backup or undo for permanent deletion.
 
 ## Website, Google Play and contact
 
