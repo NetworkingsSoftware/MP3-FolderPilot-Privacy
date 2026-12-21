@@ -23,13 +23,27 @@ De app bewaart instellingen in de privéopslag van de app op je apparaat totdat 
 
 Zoekopdrachten, de lopende slaaptimer, tags en albumhoezen zijn tijdelijk. De app houdt geen luistergeschiedenis of zoekgeschiedenis bij.
 
-## Gegevens wissen en bestanden herstellen
+## Hoe werken favorieten?
+
+Tik op het hartje om een nummer als favoriet te markeren. FolderPilot houdt een lijst bij van bestandspaden binnen je gekozen muziekmap, bijvoorbeeld `Jazz/Blue.mp3`. De app maakt geen kopie van het nummer en wijzigt de muziektags niet. Tik opnieuw op het hartje om alleen de favoriet te verwijderen.
+
+Verplaats je een nummer in FolderPilot, dan verhuist het hartje mee. Als je het bestand via een andere app verplaatst of hernoemt, kan de verwijzing verloren gaan. **Verplaats je een nummer naar de prullenbak, dan verdwijnt het uit je favorieten.** Na het herstellen kun je het opnieuw markeren met het hartje.
+
+Als ‘Map onthouden’ aanstaat, bewaart de app de lijst tussen sessies in de privéopslag op je apparaat. Zet je dit uit, dan wist de app de opgeslagen lijst. Je favorieten kunnen tijdens de lopende sessie nog zichtbaar zijn. Als je een andere hoofdmap kiest of de app reset, wordt de lijst gewist.
+
+## Hoe werkt de prullenbak?
+
+Als je een nummer verwijdert, verplaatst de app het muziekbestand zelf naar de zichtbare map `FolderPilot Prullenbak` in je gekozen hoofdmap. Zo wordt `Jazz/Blue.mp3` bijvoorbeeld `FolderPilot Prullenbak/Jazz/Blue.mp3`. Deze map staat los van de prullenbak van Android. FolderPilot leest de inhoud van deze map om verwijderde items te tonen en houdt geen aparte verwijdergeschiedenis bij.
+
+Voordat je een map zonder muziek verplaatst, controleert de app de namen en kenmerken van de inhoud, ook van verborgen bestanden en mappen. De hele map gaat met alle bestanden en submappen naar een aparte herstelmap in de prullenbak. Andere apps met toegang kunnen deze bestanden lezen, wijzigen of synchroniseren.
+
+**Herstellen** zet een item terug op de oorspronkelijke plek zonder een bestaand bestand te overschrijven. Ben je van hoofdmap gewisseld? Kies dan opnieuw de oorspronkelijke hoofdmap om de bijbehorende prullenbak te bekijken. Je kunt ook een bestandsbeheerder gebruiken. Items blijven staan totdat ze worden hersteld, verplaatst of gewist. FolderPilot leegt de prullenbak nooit automatisch.
+
+**Prullenbak legen verwijdert de getoonde nummers en mappen definitief, inclusief de volledige inhoud van die mappen.** Controleer de lijst goed. Ook handmatig toegevoegde muziek kan erop staan. Vul ter bevestiging het totale aantal getoonde nummers en mappen in. Elke verwijderde map telt één keer mee. Kies daarna Verwijderen. FolderPilot maakt geen cloudback-up en kan deze actie niet ongedaan maken.
+
+## Appgegevens wissen
 
 Zet het onthouden van de map uit om bewaarde verwijzingen te wissen en blijvende maptoegang in te trekken. Tijdens de lopende sessie kan de app nog toegang hebben. Alle instellingen resetten stopt de muziek, wist je voorkeuren en trekt de bewaarde toegang in. Bij een reset of het verwijderen van de app blijven je muziek en prullenbak intact.
-
-**Bestandsacties wijzigen de bestanden zelf.** Een verwijderd nummer verhuist naar de zichtbare map `FolderPilot Prullenbak` in je gekozen hoofdmap. Voordat je een map zonder muziek naar de prullenbak verplaatst, controleert de app namen en kenmerken, ook van verborgen bestanden en mappen. De volledige inhoud verhuist mee. Andere apps met toegang tot deze locatie kunnen deze bestanden lezen, wijzigen of synchroniseren.
-
-De prullenbak wordt nooit automatisch geleegd. Herstel items vanuit de prullenbak zolang ze beschikbaar zijn of gebruik een bestandsbeheerder. **Als je het legen bevestigt, verwijder je de getoonde nummers en mappen met hun volledige inhoud definitief.** Daar kan ook handmatig toegevoegde muziek bij zitten. De app maakt geen cloudback-up en kan definitief verwijderde bestanden niet terughalen.
 
 ## Website, Google Play en contact
 
