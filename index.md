@@ -4,7 +4,7 @@ lang: en
 title: Privacy policy
 ---
 
-MP3 FolderPilot for Android plays and organizes music in a folder you choose. **Your music and listening activity stay on your device.** The app has no internet permission and sends no data to Networkings Software, advertisers or analytics services. It has no accounts, ads, tracking or remote crash reporting.
+**MP3 FolderPilot** for Android plays and organizes music in a folder you choose. **Your music and listening activity stay on your device.** The app has no internet permission and sends no data to Networkings Software, advertisers or analytics services. It has no accounts, ads, tracking or remote crash reporting.
 
 ## Access to your music
 

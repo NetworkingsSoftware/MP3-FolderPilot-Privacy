@@ -5,7 +5,7 @@ title: Privacybeleid
 permalink: /nl/
 ---
 
-Met MP3 FolderPilot voor Android speel je muziek af en beheer je bestanden in een map die je zelf kiest. **Je muziek en luistergegevens blijven op je apparaat.** De app heeft geen internettoegang en stuurt geen gegevens naar Networkings Software, adverteerders of analysediensten. De app gebruikt geen accounts, advertenties, tracking of externe crashrapportage.
+Met **MP3 FolderPilot** voor Android speel je muziek af en beheer je bestanden in een map die je zelf kiest. **Je muziek en luistergegevens blijven op je apparaat.** De app heeft geen internettoegang en stuurt geen gegevens naar Networkings Software, adverteerders of analysediensten. De app gebruikt geen accounts, advertenties, tracking of externe crashrapportage.
 
 ## Toegang tot je muziek
 
