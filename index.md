@@ -34,7 +34,7 @@ With folder memory on, the list is stored privately on your device between sessi
 
 Removing a track moves the actual file to the visible `FolderPilot Prullenbak` folder under your chosen music folder. For example, `Jazz/Blue.mp3` becomes `FolderPilot Prullenbak/Jazz/Blue.mp3`. This is separate from Android’s system trash. FolderPilot reads this folder to show removed items and keeps no separate deletion history.
 
-Before moving a folder without music, the app checks names and attributes, including hidden entries. The whole folder moves to a separate recovery location inside Trash, including all subfolders and files. Other apps with access can read, change or sync these files.
+Before moving a folder without music, the app checks names and attributes, including hidden entries. During folder and trash checks, if a possible audio file starts with `._`, the app reads up to 218 header bytes locally to identify AppleDouble metadata. It does not save or transmit the header. Recognized metadata files count as extra files and stay with the folder during removal and recovery. Unidentified audio still blocks removal. The whole folder moves to a separate recovery location inside Trash, including all subfolders and files. Other apps with access can read, change or sync these files.
 
 **Restore** returns an item to its original location without overwriting an existing file. If you change music folders, select the original folder again to see its Trash. You can also use a file manager. Items stay there until restored, moved or deleted. FolderPilot never empties Trash automatically.
 
