@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="{{ page.lang }}">
+<html lang="{{ page.lang }}"{% if page.lang == "ar" %} dir="rtl"{% endif %}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,14 +13,14 @@ header,footer{display:flex;align-items:center;justify-content:space-between;gap:
 b{display:flex;align-items:center;gap:.6rem}svg,a{color:var(--green)}a{text-underline-offset:.2em}
 h1,h2{line-height:1.16;letter-spacing:-.03em}h1{font-size:clamp(2rem,7vw,3rem);margin:2.5rem 0 .4rem}h2{font-size:1.45rem;margin-top:2rem;color:var(--green)}
 time,footer{color:var(--muted)}time{display:block;font-size:.95rem;margin-bottom:2rem}
-ul{padding-left:1.3rem}li{margin-bottom:.65em}li::marker{color:var(--green)}code{font-size:.92em}footer{margin-top:2.5rem;border-top:1px solid var(--rule);border-bottom:none}
+ul{padding-inline-start:1.3rem}li{margin-bottom:.65em}li::marker{color:var(--green)}code{font-size:.92em}footer{margin-top:2.5rem;border-top:1px solid var(--rule);border-bottom:none}
 </style>
 </head>
 <body>
 <header><b><svg width="32" height="28" viewBox="0 0 32 28" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M1 5Q1 2 4 2H12L16 6H28Q31 6 31 9V23Q31 26 28 26H4Q1 26 1 23ZM13 10V22L23 16Z"/></svg> MP3 FolderPilot</b>
-{% if page.lang == 'nl' %}<a href="../" lang="en" hreflang="en">English</a>{% else %}<a href="./nl/" lang="nl" hreflang="nl">Nederlands</a>{% endif %}</header>
+{% if page.lang == 'nl' %}<a href="../" lang="en" hreflang="en">English</a>{% else %}<a href="/MP3-FolderPilot-Privacy/nl/" lang="nl" hreflang="nl">Nederlands</a>{% endif %}</header>
 <main><h1>{{ page.title }}</h1>
-<time datetime="2026-12-21">{% if page.lang == 'nl' %}Bijgewerkt op 21 december 2026{% else %}Updated 21 December 2026{% endif %}</time>
+<time datetime="2026-12-21" dir="ltr">2026-12-21</time>
 {{ content }}
 </main><footer>Networkings Software</footer>
 </body></html>

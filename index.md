@@ -4,6 +4,8 @@ lang: en
 title: Privacy policy
 ---
 
+[Nederlands](/MP3-FolderPilot-Privacy/nl/) · [English](/MP3-FolderPilot-Privacy/) · [Español](/MP3-FolderPilot-Privacy/es/) · [Deutsch](/MP3-FolderPilot-Privacy/de/) · [Français](/MP3-FolderPilot-Privacy/fr/) · [Português (Brasil)](/MP3-FolderPilot-Privacy/pt/) · [हिन्दी](/MP3-FolderPilot-Privacy/hi/) · [Bahasa Indonesia](/MP3-FolderPilot-Privacy/id/) · [日本語](/MP3-FolderPilot-Privacy/ja/) · [Italiano](/MP3-FolderPilot-Privacy/it/) · [العربية](/MP3-FolderPilot-Privacy/ar/) · [한국어](/MP3-FolderPilot-Privacy/ko/)
+
 **MP3 FolderPilot** for Android plays and organizes music in a folder you choose. **Your music and listening activity stay on your device.** The app has no internet permission and sends no data to Networkings Software, advertisers or analytics services. It has no accounts, ads, tracking or remote crash reporting.
 
 ## Access to your music
@@ -20,7 +22,11 @@ The app stores settings in its private storage on your device until you change o
 * **Playback position** saves one track, the playback time and whether it was playing. Automatic playback resumes by default if the track is available and folder and position memory are on. You can disable automatic playback separately.
 * **Queue memory** saves references to the current and upcoming tracks.
 
-Searches, the running sleep timer, tags and artwork are temporary. The app keeps no listening history or search log.
+* **Remember library** For faster startup, a remembered folder uses a local index by default. It stores paths, names, size, modification time, title, artist, album and duration. No music or artwork. Clear it in Privacy. Disabling memory, switching roots or resetting also clears it.
+
+Start faster with a local index and background refresh. See progress while scanning. Totals include all subfolders. Hidden names and known system folders are skipped.
+
+Searches, the running sleep timer and artwork are temporary. The app keeps no listening history or search log.
 
 ## How favorites work
 
@@ -31,6 +37,8 @@ When you move a track in FolderPilot, its favorite follows it. Moving or renamin
 With folder memory on, the list is stored privately on your device between sessions. Turning it off clears the saved list. Favorites can still appear during the current session. Choosing a different root folder or resetting the app clears the list.
 
 ## How Trash works
+
+When you remove a track, it moves to trash automatically after 10 seconds. You can cancel or move it right away. Write access is required. Restore the track from Trash.
 
 Removing a track moves the actual file to the visible `FolderPilot Prullenbak` folder under your chosen music folder. For example, `Jazz/Blue.mp3` becomes `FolderPilot Prullenbak/Jazz/Blue.mp3`. This is separate from Android’s system trash. FolderPilot reads this folder to show removed items and keeps no separate deletion history.
 

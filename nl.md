@@ -5,6 +5,8 @@ title: Privacybeleid
 permalink: /nl/
 ---
 
+[Nederlands](/MP3-FolderPilot-Privacy/nl/) · [English](/MP3-FolderPilot-Privacy/) · [Español](/MP3-FolderPilot-Privacy/es/) · [Deutsch](/MP3-FolderPilot-Privacy/de/) · [Français](/MP3-FolderPilot-Privacy/fr/) · [Português (Brasil)](/MP3-FolderPilot-Privacy/pt/) · [हिन्दी](/MP3-FolderPilot-Privacy/hi/) · [Bahasa Indonesia](/MP3-FolderPilot-Privacy/id/) · [日本語](/MP3-FolderPilot-Privacy/ja/) · [Italiano](/MP3-FolderPilot-Privacy/it/) · [العربية](/MP3-FolderPilot-Privacy/ar/) · [한국어](/MP3-FolderPilot-Privacy/ko/)
+
 Met **MP3 FolderPilot** voor Android speel je muziek af en beheer je bestanden in een map die je zelf kiest. **Je muziek en luistergegevens blijven op je apparaat.** De app heeft geen internettoegang en stuurt geen gegevens naar Networkings Software, adverteerders of analysediensten. De app gebruikt geen accounts, advertenties, tracking of externe crashrapportage.
 
 ## Toegang tot je muziek
@@ -21,7 +23,11 @@ De app bewaart instellingen in de privéopslag van de app op je apparaat totdat 
 * **Afspeelpositie onthouden** bewaart één nummer, de positie en of de muziek speelde. De app hervat het afspelen standaard als het nummer nog beschikbaar is en de app de map en positie onthoudt. Je kunt automatisch hervatten apart uitzetten.
 * **Wachtrij onthouden** bewaart verwijzingen naar het huidige nummer en de volgende nummers.
 
-Zoekopdrachten, de lopende slaaptimer, tags en albumhoezen zijn tijdelijk. De app houdt geen luistergeschiedenis of zoekgeschiedenis bij.
+* **Bibliotheek onthouden** Voor snel starten bewaart de lokale index standaard bij een onthouden map de paden, namen, grootte, wijzigingsdatum, titel, artiest, album en duur. Geen muziek of hoezen. Wis de index via Privacy. Uitschakelen, van hoofdmap wisselen en resetten wissen hem ook.
+
+Sneller starten met een lokale index en verversen op de achtergrond. Tijdens het inlezen zie je de voortgang. De telling omvat alle submappen. Verborgen namen en bekende systeemmappen worden overgeslagen.
+
+Zoekopdrachten, de lopende slaaptimer en albumhoezen zijn tijdelijk. De app houdt geen luistergeschiedenis of zoekgeschiedenis bij.
 
 ## Hoe werken favorieten?
 
@@ -32,6 +38,8 @@ Verplaats je een nummer in FolderPilot, dan verhuist het hartje mee. Als je het 
 Als ‘Map onthouden’ aanstaat, bewaart de app de lijst tussen sessies in de privéopslag op je apparaat. Zet je dit uit, dan wist de app de opgeslagen lijst. Je favorieten kunnen tijdens de lopende sessie nog zichtbaar zijn. Als je een andere hoofdmap kiest of de app reset, wordt de lijst gewist.
 
 ## Hoe werkt de prullenbak?
+
+Als je een nummer verwijdert, gaat het na 10 seconden automatisch naar de prullenbak. Je kunt annuleren of het meteen verplaatsen. Hiervoor is schrijftoegang nodig. Je kunt het nummer herstellen via Prullenbak.
 
 Als je een nummer verwijdert, verplaatst de app het muziekbestand zelf naar de zichtbare map `FolderPilot Prullenbak` in je gekozen hoofdmap. Zo wordt `Jazz/Blue.mp3` bijvoorbeeld `FolderPilot Prullenbak/Jazz/Blue.mp3`. Deze map staat los van de prullenbak van Android. FolderPilot leest de inhoud van deze map om verwijderde items te tonen en houdt geen aparte verwijdergeschiedenis bij.
 
