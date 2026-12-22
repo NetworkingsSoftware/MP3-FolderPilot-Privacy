@@ -7,7 +7,13 @@ permalink: /nl/
 
 [Nederlands](/MP3-FolderPilot-Privacy/nl/) · [English](/MP3-FolderPilot-Privacy/) · [Español](/MP3-FolderPilot-Privacy/es/) · [Deutsch](/MP3-FolderPilot-Privacy/de/) · [Français](/MP3-FolderPilot-Privacy/fr/) · [Português (Brasil)](/MP3-FolderPilot-Privacy/pt/) · [हिन्दी](/MP3-FolderPilot-Privacy/hi/) · [Bahasa Indonesia](/MP3-FolderPilot-Privacy/id/) · [日本語](/MP3-FolderPilot-Privacy/ja/) · [Italiano](/MP3-FolderPilot-Privacy/it/) · [العربية](/MP3-FolderPilot-Privacy/ar/) · [한국어](/MP3-FolderPilot-Privacy/ko/)
 
-Met **MP3 FolderPilot** voor Android speel je muziek af en beheer je bestanden in een map die je zelf kiest. **Je muziek en luistergegevens blijven op je apparaat.** De app heeft geen internettoegang en stuurt geen gegevens naar Networkings Software, adverteerders of analysediensten. De app gebruikt geen accounts, advertenties, tracking of externe crashrapportage.
+Met **MP3 FolderPilot** voor Android speel je muziek af en beheer je bestanden in een map die je zelf kiest. De app heeft geen internettoegang en stuurt geen gegevens naar Networkings Software, adverteerders of analysediensten. De app gebruikt geen accounts, advertenties, tracking of externe crashrapportage.
+
+## Android Auto · 1.1.0
+
+Android Auto staat standaard aan. Zet het uit in Instellingen op je telefoon. Android Auto en de gekoppelde auto kunnen map- en bestandsnamen, titels, artiesten, albums, kleine hoezen, vastgepinde mappen, favorieten, de wachtrij en afspeelstatus tonen. Google kan spraakopdrachten verwerken. FolderPilot zoekt lokaal, heeft geen microfoon- of internettoegang en bewaart geen zoek- of luistergeschiedenis.
+
+De koppeling gebruikt dezelfde speler en de gekozen muziekmap. Bij het verbinden start FolderPilot zelf geen muziek. Je kunt mappen afspelen, nummers kiezen en waar ondersteund favorieten, de wachtrij, willekeurig afspelen en herhalen bedienen. Bestandsbeheer blijft op de telefoon. De schakelaar wordt lokaal bewaard tot je hem wijzigt of de instellingen herstelt. Uitzetten blokkeert nieuwe bibliotheekverzoeken. Gewone Android-mediabediening blijft beschikbaar. Voor al getoonde gegevens en spraak gelden ook de instellingen en voorwaarden van de auto en Google.
 
 ## Toegang tot je muziek
 

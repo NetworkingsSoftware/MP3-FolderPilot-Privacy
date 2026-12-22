@@ -9,9 +9,15 @@ permalink: /pt/
 
 **MP3 FolderPilot · Android**
 
-Sua música e seus hábitos de escuta são particulares. Músicas, preferências e favoritos ficam no seu dispositivo. Sem anúncios, rastreamento ou contas.
+O FolderPilot toca músicas localmente, sem contas, anúncios ou rastreamento.
 
 Sem acesso à internet, envios, anúncios, contas, rastreamento, cookies ou histórico. Mover depende do armazenamento local. WMA sem proteção é reproduzido localmente com FFmpeg 8.0.4 (LGPL 2.1+). Limite por faixa de 64 MiB de entrada e 192 MiB de áudio decodificado.
+
+## Android Auto · 1.1.0
+
+O Android Auto vem ativado. Para desativar, use as configurações do app no celular. O Android Auto e o carro conectado podem exibir nomes de pastas e arquivos, títulos, artistas, álbuns, capas pequenas, pastas fixadas, favoritos, fila e estado da reprodução. O Google pode processar comandos de voz. O FolderPilot pesquisa localmente, sem permissão de microfone ou internet, e não guarda histórico de buscas nem de reprodução.
+
+A conexão usa o mesmo player e a pasta escolhida. A conexão por si só não inicia a reprodução no FolderPilot. Você pode tocar pastas, escolher faixas e, quando houver suporte, controlar favoritos, fila, modo aleatório e repetição. Os arquivos são gerenciados no celular. A opção fica salva localmente até ser alterada ou redefinida. Desativá-la bloqueia novas solicitações à biblioteca. Os controles de mídia do Android continuam disponíveis. As regras e configurações do veículo e do Google também se aplicam aos dados já exibidos e aos pedidos de voz.
 
 ## Música
 

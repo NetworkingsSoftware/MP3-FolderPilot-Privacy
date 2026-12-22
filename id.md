@@ -9,9 +9,15 @@ permalink: /id/
 
 **MP3 FolderPilot · Android**
 
-Musik dan kebiasaan mendengarkan Anda bersifat pribadi. Musik, preferensi, dan favorit tetap di perangkat Anda. Tanpa iklan, pelacakan, atau akun.
+FolderPilot memutar musik secara lokal tanpa akun, iklan, atau pelacakan.
 
 Tanpa akses internet, unggahan, iklan, akun, pelacakan, kuki atau riwayat dengar. Pemindahan memerlukan penyimpanan lokal yang mendukungnya. WMA tanpa proteksi diputar lokal dengan FFmpeg 8.0.4 (LGPL 2.1+). Batas per lagu 64 MiB masukan dan 192 MiB audio terdekode.
+
+## Android Auto · 1.1.0
+
+Android Auto aktif secara bawaan. Anda dapat menonaktifkannya di Setelan aplikasi pada ponsel. Android Auto dan mobil yang terhubung dapat menampilkan nama folder dan file, judul, artis, album, gambar sampul kecil, folder yang disematkan, favorit, antrean, dan status pemutaran. Google dapat memproses perintah suara. FolderPilot mencari secara lokal tanpa izin mikrofon atau internet dan tidak menyimpan riwayat pencarian atau pemutaran.
+
+Koneksi ini memakai pemutar dan folder musik yang sama. Menghubungkan mobil saja tidak memulai pemutaran di FolderPilot. Anda dapat memutar folder, memilih lagu, dan jika didukung, mengatur favorit, antrean, putar acak, dan pengulangan. File dikelola di ponsel. Pilihan disimpan di perangkat hingga diubah atau disetel ulang. Menonaktifkannya memblokir permintaan baru ke koleksi. Kontrol media Android tetap tersedia. Kebijakan dan setelan mobil serta Google juga berlaku untuk data yang sudah ditampilkan dan perintah suara.
 
 ## Musik
 

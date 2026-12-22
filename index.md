@@ -6,7 +6,13 @@ title: Privacy policy
 
 [Nederlands](/MP3-FolderPilot-Privacy/nl/) · [English](/MP3-FolderPilot-Privacy/) · [Español](/MP3-FolderPilot-Privacy/es/) · [Deutsch](/MP3-FolderPilot-Privacy/de/) · [Français](/MP3-FolderPilot-Privacy/fr/) · [Português (Brasil)](/MP3-FolderPilot-Privacy/pt/) · [हिन्दी](/MP3-FolderPilot-Privacy/hi/) · [Bahasa Indonesia](/MP3-FolderPilot-Privacy/id/) · [日本語](/MP3-FolderPilot-Privacy/ja/) · [Italiano](/MP3-FolderPilot-Privacy/it/) · [العربية](/MP3-FolderPilot-Privacy/ar/) · [한국어](/MP3-FolderPilot-Privacy/ko/)
 
-**MP3 FolderPilot** for Android plays and organizes music in a folder you choose. **Your music and listening activity stay on your device.** The app has no internet permission and sends no data to Networkings Software, advertisers or analytics services. It has no accounts, ads, tracking or remote crash reporting.
+**MP3 FolderPilot** for Android plays and organizes music in a folder you choose. The app has no internet permission and sends no data to Networkings Software, advertisers or analytics services. It has no accounts, ads, tracking or remote crash reporting.
+
+## Android Auto · 1.1.0
+
+Android Auto is on by default. Turn it off in Settings on your phone. Android Auto and the connected car can display folder and file names, titles, artists, albums, small covers, pinned folders, favorites, the queue and playback state. Google may process voice commands. FolderPilot searches locally, has no microphone or internet permission and keeps no search or listening history.
+
+The connection uses the same player and selected music folder. Connecting alone does not start playback in FolderPilot. You can play folders, select songs and, where supported, control favorites, the queue, shuffle and repeat. File management stays on the phone. The switch is stored locally until changed or reset. Turning it off blocks new library requests. Standard Android media controls remain available. Your car’s and Google’s settings and policies also apply to information already displayed and to voice requests.
 
 ## Access to your music
 
