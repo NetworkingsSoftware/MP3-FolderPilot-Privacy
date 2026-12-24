@@ -13,11 +13,11 @@ FolderPilot riproduce musica in locale, senza account, pubblicità o tracciament
 
 Nessun accesso a Internet, invio, account, pubblicità, tracciamento, cookie o cronologia di ascolto. Gli spostamenti richiedono memoria locale compatibile. WMA non protetti in locale con FFmpeg 8.0.4 (LGPL 2.1+). Massimo 64 MiB in ingresso e 192 MiB di audio decodificato per brano.
 
-## Android Auto · 1.1.0
+## Android Auto · 1.1.2
 
 Android Auto è attivo per impostazione predefinita. Puoi disattivarlo nelle impostazioni dell’app sul telefono. Android Auto e l’auto connessa possono mostrare nomi di cartelle e file, titoli, artisti, album, copertine ridotte, cartelle fissate, preferiti, coda e stato di riproduzione. Google può elaborare i comandi vocali. FolderPilot cerca in locale, non ha accesso al microfono o a Internet e non conserva la cronologia di ricerche o ascolti.
 
-Si usano lo stesso lettore e la cartella scelta. La sola connessione non avvia la riproduzione in FolderPilot. Puoi riprodurre cartelle, scegliere brani e, se supportato, gestire preferiti, coda, modalità casuale e ripetizione. I file si gestiscono sul telefono. La scelta resta sul dispositivo fino alla modifica o al ripristino. Disattivarla blocca nuove richieste alla raccolta. I comandi multimediali di Android restano disponibili. Per i dati già mostrati e i comandi vocali valgono anche le impostazioni e le informative dell’auto e di Google.
+Si usano lo stesso lettore e la cartella scelta. La sola connessione non avvia la riproduzione in FolderPilot. Puoi riprodurre cartelle, scegliere brani e, se supportato, gestire preferiti, coda, modalità casuale e ripetizione. In Android Auto tocca una volta il cestino per spostarvi il brano corrente dopo 10 secondi. Tocca la X durante il conto alla rovescia per annullare. Sul telefono hai 6 secondi. FolderPilot verifica il collegamento all’auto in locale. L’azione si annulla se manca il permesso di scrittura, se cambia il brano o se la connessione si interrompe. Ripristina il brano dal cestino di FolderPilot sul telefono. La scelta resta sul dispositivo fino alla modifica o al ripristino. Disattivarla blocca nuove richieste alla raccolta. I comandi multimediali di Android restano disponibili. Per i dati già mostrati e i comandi vocali valgono anche le impostazioni e le informative dell’auto e di Google.
 
 ## Musica
 
@@ -39,7 +39,7 @@ Tocca il cuore per salvare o rimuovere un percorso dai preferiti. Il cestino rim
 
 ## Cestino
 
-Quando rimuovi un brano, viene spostato automaticamente nel cestino dopo 10 secondi. Puoi annullare o spostarlo subito. Serve il permesso di scrittura. Puoi ripristinarlo dal cestino.
+Sul telefono e nel lettore web, il brano selezionato viene spostato automaticamente nel cestino dopo 6 secondi. Puoi annullare o spostarlo subito. Serve il permesso di scrittura. Puoi ripristinarlo dal cestino.
 
 Il brano passa a FolderPilot Prullenbak nella cartella musicale col percorso originale. Sposta una cartella senza musica alla volta con tutto il contenuto. Vengono controllati nomi e attributi anche di file nascosti e sottocartelle. Ripristina dal cestino se la destinazione è libera. Nessuna pulizia automatica o sovrascrittura. Solo svuotando il cestino elimini definitivamente gli elementi elencati e tutto il contenuto delle cartelle. Digita la somma di brani singoli e cartelle rimosse e scegli Elimina. Ogni cartella conta una volta. Per i possibili file audio con prefisso ._ viene letta localmente solo la breve intestazione per riconoscere AppleDouble. Il controllo non la salva né la invia. I file audio dubbi bloccano lo spostamento.
 

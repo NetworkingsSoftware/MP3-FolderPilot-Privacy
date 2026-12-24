@@ -13,11 +13,11 @@ FolderPilot lit votre musique localement, sans compte, publicité ni suivi.
 
 Sans accès Internet, publicité, compte, envoi, suivi, cookies ni historique d’écoute. Déplacement selon le stockage local. Lecture locale des WMA non protégés avec FFmpeg 8.0.4 (LGPL 2.1+). Maximum par titre de 64 MiB en entrée et 192 MiB de son décodé.
 
-## Android Auto · 1.1.0
+## Android Auto · 1.1.2
 
 Android Auto est activé par défaut. Vous pouvez le désactiver dans les paramètres de l’application sur le téléphone. Android Auto et la voiture connectée peuvent afficher les noms des dossiers et fichiers, les titres, artistes, albums, pochettes réduites, dossiers épinglés, favoris, la file et l’état de lecture. Google peut traiter les commandes vocales. FolderPilot effectue les recherches localement, sans accès au micro ni à Internet, et ne conserve aucun historique de recherche ou d’écoute.
 
-La connexion utilise le même lecteur et le dossier choisi. La connexion seule ne lance pas la lecture dans FolderPilot. Vous pouvez lire des dossiers, choisir des titres et, selon la voiture, gérer les favoris, la file, la lecture aléatoire et la répétition. La gestion des fichiers reste sur le téléphone. Le réglage est conservé localement jusqu’à modification ou réinitialisation. La désactivation bloque les nouvelles demandes d’accès à la bibliothèque. Les commandes multimédias Android restent disponibles. Les règles et réglages de la voiture et de Google s’appliquent aussi aux données déjà affichées et aux commandes vocales.
+La connexion utilise le même lecteur et le dossier choisi. La connexion seule ne lance pas la lecture dans FolderPilot. Vous pouvez lire des dossiers, choisir des titres et, selon la voiture, gérer les favoris, la file, la lecture aléatoire et la répétition. Dans Android Auto, touchez une fois la corbeille pour y envoyer le titre en cours après 10 secondes. Touchez la croix pendant le décompte pour annuler. Sur le téléphone, vous disposez de 6 secondes. FolderPilot vérifie localement la connexion à la voiture. Sans autorisation d’écriture préalable, en cas de changement de titre ou de déconnexion, l’action est annulée. Restaurez le titre depuis la corbeille de FolderPilot sur le téléphone. Le réglage est conservé localement jusqu’à modification ou réinitialisation. La désactivation bloque les nouvelles demandes d’accès à la bibliothèque. Les commandes multimédias Android restent disponibles. Les règles et réglages de la voiture et de Google s’appliquent aussi aux données déjà affichées et aux commandes vocales.
 
 ## Musique
 
@@ -39,7 +39,7 @@ Le cœur ajoute ou retire un chemin des favoris. Mettre un titre à la corbeille
 
 ## Corbeille
 
-Quand vous retirez un titre, il est envoyé automatiquement à la corbeille après 10 secondes. Vous pouvez annuler ou le déplacer immédiatement. L’accès en écriture est nécessaire. Vous pouvez le restaurer depuis la corbeille.
+Sur le téléphone et dans le lecteur web, le titre sélectionné est automatiquement envoyé à la corbeille après 6 secondes. Vous pouvez annuler ou le déplacer immédiatement. L’accès en écriture est nécessaire. Vous pouvez le restaurer depuis la corbeille.
 
 Chaque titre rejoint FolderPilot Prullenbak dans le dossier musical avec son chemin initial. Déplacez un seul dossier sans musique à la fois avec tout son contenu. Les noms et attributs sont vérifiés même pour les fichiers cachés et sous-dossiers. Restaurez depuis la corbeille si la destination est libre. Aucun vidage automatique ni écrasement. Seul le vidage supprime définitivement les éléments affichés et tout le contenu des dossiers. Saisissez la somme des titres isolés et des dossiers retirés puis choisissez Supprimer. Chaque dossier compte une fois. Pour les fichiers audio potentiels dont le nom commence par ._, seul le court en-tête est vérifié localement pour reconnaître AppleDouble. Le contrôle ne le conserve ni ne le transmet. Tout doute sur un fichier audio bloque le déplacement.
 

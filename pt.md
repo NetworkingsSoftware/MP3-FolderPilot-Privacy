@@ -13,11 +13,11 @@ O FolderPilot toca músicas localmente, sem contas, anúncios ou rastreamento.
 
 Sem acesso à internet, envios, anúncios, contas, rastreamento, cookies ou histórico. Mover depende do armazenamento local. WMA sem proteção é reproduzido localmente com FFmpeg 8.0.4 (LGPL 2.1+). Limite por faixa de 64 MiB de entrada e 192 MiB de áudio decodificado.
 
-## Android Auto · 1.1.0
+## Android Auto · 1.1.2
 
 O Android Auto vem ativado. Para desativar, use as configurações do app no celular. O Android Auto e o carro conectado podem exibir nomes de pastas e arquivos, títulos, artistas, álbuns, capas pequenas, pastas fixadas, favoritos, fila e estado da reprodução. O Google pode processar comandos de voz. O FolderPilot pesquisa localmente, sem permissão de microfone ou internet, e não guarda histórico de buscas nem de reprodução.
 
-A conexão usa o mesmo player e a pasta escolhida. A conexão por si só não inicia a reprodução no FolderPilot. Você pode tocar pastas, escolher faixas e, quando houver suporte, controlar favoritos, fila, modo aleatório e repetição. Os arquivos são gerenciados no celular. A opção fica salva localmente até ser alterada ou redefinida. Desativá-la bloqueia novas solicitações à biblioteca. Os controles de mídia do Android continuam disponíveis. As regras e configurações do veículo e do Google também se aplicam aos dados já exibidos e aos pedidos de voz.
+A conexão usa o mesmo player e a pasta escolhida. A conexão por si só não inicia a reprodução no FolderPilot. Você pode tocar pastas, escolher faixas e, quando houver suporte, controlar favoritos, fila, modo aleatório e repetição. No Android Auto, toque uma vez na lixeira para enviar a faixa atual para lá após 10 segundos. Toque no X durante a contagem para cancelar. No celular, você tem 6 segundos. O FolderPilot verifica a conexão com o carro localmente. A ação é cancelada se já não houver permissão de gravação, se a faixa mudar ou se a conexão cair. Restaure a faixa na lixeira do FolderPilot pelo celular. A opção fica salva localmente até ser alterada ou redefinida. Desativá-la bloqueia novas solicitações à biblioteca. Os controles de mídia do Android continuam disponíveis. As regras e configurações do veículo e do Google também se aplicam aos dados já exibidos e aos pedidos de voz.
 
 ## Música
 
@@ -39,7 +39,7 @@ Toque no coração para salvar ou remover o caminho dos favoritos. Enviar à lix
 
 ## Lixeira
 
-Ao remover uma faixa, ela vai automaticamente para a lixeira após 10 segundos. Você pode cancelar ou mover na hora. É preciso permitir a gravação. Restaure a faixa na lixeira.
+No celular e no player da web, a faixa selecionada vai automaticamente para a lixeira após 6 segundos. Você pode cancelar ou mover na hora. É preciso permitir a gravação. Restaure a faixa na lixeira.
 
 A faixa vai para FolderPilot Prullenbak dentro da pasta de músicas com o caminho original. Mova uma pasta sem música por vez com todo o conteúdo. São verificados nomes e atributos até de arquivos ocultos e subpastas. Restaure pela lixeira se o destino estiver livre. Não há limpeza automática nem sobrescrita. Só esvaziar a lixeira exclui definitivamente os itens listados e todo o conteúdo das pastas. Digite a soma de faixas avulsas e pastas removidas e toque em Excluir. Conte cada pasta uma vez. Em possíveis arquivos de áudio com nome iniciado por ._, a verificação lê localmente só o cabeçalho curto para identificar AppleDouble. Ela não salva nem envia esses dados. Áudio não identificado impede a operação.
 

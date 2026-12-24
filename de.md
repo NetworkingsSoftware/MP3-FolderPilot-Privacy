@@ -13,11 +13,11 @@ FolderPilot spielt Musik lokal ab, ohne Konto, Werbung oder Tracking.
 
 Kein Internetzugriff, keine Werbung, Konten, Uploads, Cookies, Nachverfolgung oder Hörchronik. Verschieben erfordert geeigneten lokalen Speicher. Ungeschütztes WMA lokal mit FFmpeg 8.0.4 (LGPL 2.1+). Pro Titel höchstens 64 MiB Eingabe und 192 MiB decodierter Ton.
 
-## Android Auto · 1.1.0
+## Android Auto · 1.1.2
 
 Android Auto ist standardmäßig aktiv. Du kannst es in den App-Einstellungen auf dem Smartphone ausschalten. Android Auto und das verbundene Auto können Ordner- und Dateinamen, Titel, Interpreten, Alben, kleine Cover, angeheftete Ordner, Favoriten, Warteschlange und Wiedergabestatus anzeigen. Google kann Sprachbefehle verarbeiten. FolderPilot sucht lokal, hat keinen Mikrofon- oder Internetzugriff und speichert keinen Such- oder Hörverlauf.
 
-Die Verbindung nutzt denselben Player und den gewählten Ordner. Das Verbinden allein startet in FolderPilot keine Wiedergabe. Du kannst Ordner abspielen, Titel auswählen und je nach Auto Favoriten, Warteschlange, Zufallswiedergabe und Wiederholung steuern. Dateien verwaltest du auf dem Smartphone. Die Einstellung bleibt lokal gespeichert, bis du sie änderst oder zurücksetzt. Ausschalten blockiert neue Bibliotheksanfragen. Die Android-Mediensteuerung bleibt verfügbar. Für schon angezeigte Daten und Sprachbefehle gelten auch die Einstellungen und Richtlinien des Fahrzeugs und von Google.
+Die Verbindung nutzt denselben Player und den gewählten Ordner. Das Verbinden allein startet in FolderPilot keine Wiedergabe. Du kannst Ordner abspielen, Titel auswählen und je nach Auto Favoriten, Warteschlange, Zufallswiedergabe und Wiederholung steuern. Tippe in Android Auto einmal auf den Papierkorb, um den aktuellen Titel nach 10 Sekunden dorthin zu verschieben. Tippe während des Countdowns zum Abbrechen auf das X. Auf dem Smartphone hast du 6 Sekunden. FolderPilot prüft die Verbindung zum Auto lokal. Ohne bestehenden Schreibzugriff, bei Titelwechsel oder Verbindungsabbruch wird der Vorgang abgebrochen. Stelle den Titel auf dem Smartphone im Papierkorb von FolderPilot wieder her. Die Einstellung bleibt lokal gespeichert, bis du sie änderst oder zurücksetzt. Ausschalten blockiert neue Bibliotheksanfragen. Die Android-Mediensteuerung bleibt verfügbar. Für schon angezeigte Daten und Sprachbefehle gelten auch die Einstellungen und Richtlinien des Fahrzeugs und von Google.
 
 ## Musik
 
@@ -39,7 +39,7 @@ Mit dem Herz speicherst oder entfernst du den Pfad eines Favoriten. Der Papierko
 
 ## Papierkorb
 
-Beim Entfernen wandert ein Titel nach 10 Sekunden automatisch in den Papierkorb. Du kannst abbrechen oder ihn sofort verschieben. Schreibzugriff ist erforderlich. Im Papierkorb kannst du ihn wiederherstellen.
+Auf dem Smartphone und im Webplayer wird der ausgewählte Titel nach 6 Sekunden automatisch in den Papierkorb verschoben. Du kannst abbrechen oder ihn sofort verschieben. Schreibzugriff ist erforderlich. Im Papierkorb kannst du ihn wiederherstellen.
 
 Titel landen mit ihrem Pfad in FolderPilot Prullenbak im Musikordner. Verschiebe jeweils einen musikfreien Ordner samt Inhalt. Die Prüfung umfasst Namen und Merkmale versteckter Dateien und Unterordner. Stelle Einträge im Papierkorb wieder her, wenn das Ziel frei ist. Kein automatisches Leeren oder Überschreiben. Nur das Leeren löscht die angezeigten Einträge samt Ordnerinhalt endgültig. Gib die Summe aus einzelnen Titeln und entfernten Ordnern ein und wähle Löschen. Jeder Ordner zählt einmal. Bei möglichen Audiodateien mit ._ am Namensanfang prüft die App lokal nur den kurzen Dateikopf auf AppleDouble. Die Prüfung speichert oder sendet ihn nicht. Unklare Audiodateien verhindern das Verschieben.
 

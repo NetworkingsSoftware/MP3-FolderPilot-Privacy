@@ -8,11 +8,11 @@ title: Privacy policy
 
 **MP3 FolderPilot** for Android plays and organizes music in a folder you choose. The app has no internet permission and sends no data to Networkings Software, advertisers or analytics services. It has no accounts, ads, tracking or remote crash reporting.
 
-## Android Auto · 1.1.0
+## Android Auto · 1.1.2
 
 Android Auto is on by default. Turn it off in Settings on your phone. Android Auto and the connected car can display folder and file names, titles, artists, albums, small covers, pinned folders, favorites, the queue and playback state. Google may process voice commands. FolderPilot searches locally, has no microphone or internet permission and keeps no search or listening history.
 
-The connection uses the same player and selected music folder. Connecting alone does not start playback in FolderPilot. You can play folders, select songs and, where supported, control favorites, the queue, shuffle and repeat. File management stays on the phone. The switch is stored locally until changed or reset. Turning it off blocks new library requests. Standard Android media controls remain available. Your car’s and Google’s settings and policies also apply to information already displayed and to voice requests.
+The connection uses the same player and selected music folder. Connecting alone does not start playback in FolderPilot. You can play folders, select songs and, where supported, control favorites, the queue, shuffle and repeat. Tap the trash icon once in Android Auto to move the current track to trash after 10 seconds. Tap the X during the countdown to cancel. On your phone you have 6 seconds. FolderPilot checks the car connection locally. The action stops without existing write access, when the track changes or if the connection drops. Restore the track from Trash on your phone. The switch is stored locally until changed or reset. Turning it off blocks new library requests. Standard Android media controls remain available. Your car’s and Google’s settings and policies also apply to information already displayed and to voice requests.
 
 ## Access to your music
 
@@ -44,7 +44,7 @@ With folder memory on, the list is stored privately on your device between sessi
 
 ## How Trash works
 
-When you remove a track, it moves to trash automatically after 10 seconds. You can cancel or move it right away. Write access is required. Restore the track from Trash.
+On your phone and in the web player, the selected track moves to trash automatically after 6 seconds. You can cancel or move it right away. Write access is required. Restore the track from Trash.
 
 Removing a track moves the actual file to the visible `FolderPilot Prullenbak` folder under your chosen music folder. For example, `Jazz/Blue.mp3` becomes `FolderPilot Prullenbak/Jazz/Blue.mp3`. This is separate from Android’s system trash. FolderPilot reads this folder to show removed items and keeps no separate deletion history.
 

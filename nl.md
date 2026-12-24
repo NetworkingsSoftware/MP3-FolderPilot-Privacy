@@ -9,11 +9,11 @@ permalink: /nl/
 
 Met **MP3 FolderPilot** voor Android speel je muziek af en beheer je bestanden in een map die je zelf kiest. De app heeft geen internettoegang en stuurt geen gegevens naar Networkings Software, adverteerders of analysediensten. De app gebruikt geen accounts, advertenties, tracking of externe crashrapportage.
 
-## Android Auto · 1.1.0
+## Android Auto · 1.1.2
 
 Android Auto staat standaard aan. Zet het uit in Instellingen op je telefoon. Android Auto en de gekoppelde auto kunnen map- en bestandsnamen, titels, artiesten, albums, kleine hoezen, vastgepinde mappen, favorieten, de wachtrij en afspeelstatus tonen. Google kan spraakopdrachten verwerken. FolderPilot zoekt lokaal, heeft geen microfoon- of internettoegang en bewaart geen zoek- of luistergeschiedenis.
 
-De koppeling gebruikt dezelfde speler en de gekozen muziekmap. Bij het verbinden start FolderPilot zelf geen muziek. Je kunt mappen afspelen, nummers kiezen en waar ondersteund favorieten, de wachtrij, willekeurig afspelen en herhalen bedienen. Bestandsbeheer blijft op de telefoon. De schakelaar wordt lokaal bewaard tot je hem wijzigt of de instellingen herstelt. Uitzetten blokkeert nieuwe bibliotheekverzoeken. Gewone Android-mediabediening blijft beschikbaar. Voor al getoonde gegevens en spraak gelden ook de instellingen en voorwaarden van de auto en Google.
+De koppeling gebruikt dezelfde speler en de gekozen muziekmap. Bij het verbinden start FolderPilot zelf geen muziek. Je kunt mappen afspelen, nummers kiezen en waar ondersteund favorieten, de wachtrij, willekeurig afspelen en herhalen bedienen. Tik in Android Auto één keer op de prullenbak om het huidige nummer na 10 seconden te verplaatsen. Tik tijdens het aftellen op het kruisje om te annuleren. Op de telefoon heb je 6 seconden. FolderPilot controleert lokaal of de auto verbonden is. Zonder bestaande schrijftoegang, bij een ander nummer of als de verbinding wegvalt, stopt de actie. Herstel het nummer via Prullenbak op de telefoon. De schakelaar wordt lokaal bewaard tot je hem wijzigt of de instellingen herstelt. Uitzetten blokkeert nieuwe bibliotheekverzoeken. Gewone Android-mediabediening blijft beschikbaar. Voor al getoonde gegevens en spraak gelden ook de instellingen en voorwaarden van de auto en Google.
 
 ## Toegang tot je muziek
 
@@ -45,7 +45,7 @@ Als ‘Map onthouden’ aanstaat, bewaart de app de lijst tussen sessies in de p
 
 ## Hoe werkt de prullenbak?
 
-Als je een nummer verwijdert, gaat het na 10 seconden automatisch naar de prullenbak. Je kunt annuleren of het meteen verplaatsen. Hiervoor is schrijftoegang nodig. Je kunt het nummer herstellen via Prullenbak.
+Op de telefoon en in de webspeler gaat één gekozen nummer na 6 seconden automatisch naar de prullenbak. Je kunt annuleren of het meteen verplaatsen. Hiervoor is schrijftoegang nodig. Je kunt het nummer herstellen via Prullenbak.
 
 Als je een nummer verwijdert, verplaatst de app het muziekbestand zelf naar de zichtbare map `FolderPilot Prullenbak` in je gekozen hoofdmap. Zo wordt `Jazz/Blue.mp3` bijvoorbeeld `FolderPilot Prullenbak/Jazz/Blue.mp3`. Deze map staat los van de prullenbak van Android. FolderPilot leest de inhoud van deze map om verwijderde items te tonen en houdt geen aparte verwijdergeschiedenis bij.
 
